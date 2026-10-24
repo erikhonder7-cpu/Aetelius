@@ -27,6 +27,7 @@
 ## Лор
 
 - [Хронология и календарь](lore/hronologiya.md)
+- [География Малых Степей](lore/geografiya-malyh-stepey.md) (с картой народов)
 - [Религии и боги](lore/religii.md)
 - [Инквизиция: звания и должности](lore/inkviziciya.md)
 - [Культуры Малых Степей](lore/stepnye-kultury.md)
