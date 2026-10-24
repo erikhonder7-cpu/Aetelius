@@ -26,6 +26,7 @@
 
 ## Лор
 
+- [Персонажи](lore/personazhi.md)
 - [Хронология и календарь](lore/hronologiya.md)
 - [География Малых Степей](lore/geografiya-malyh-stepey.md) (с картой народов)
 - [Религии и боги](lore/religii.md)
