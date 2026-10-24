@@ -19,7 +19,7 @@
 
 | № | Глава | Рассказчик | Статус |
 |---|---|---|---|
-| 0 | [Введение](manuscript/00-vvedenie.md) | хроника | готово |
+| 0 | [Пролог](manuscript/00-prolog.md) | хроника | готово, переписан ([первая версия](drafts/00-vvedenie-pervaya-versiya.md)) |
 | I | [Балер](manuscript/01-baler.md) | Балер | готово, отредактировано ([первая версия](drafts/01-baler-pervaya-versiya.md)) |
 | II | [Айсара](manuscript/02-aysara.md) | Айсара | готово, отредактировано |
 | III | [Вилена](manuscript/03-vilena.md) | Вилена | готово, отредактировано ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
