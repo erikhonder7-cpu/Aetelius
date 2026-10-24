@@ -22,7 +22,7 @@
 | 0 | [Введение](manuscript/00-vvedenie.md) | хроника | готово |
 | I | [Балер](manuscript/01-baler.md) | Балер | готово, отредактировано ([первая версия](drafts/01-baler-pervaya-versiya.md)) |
 | II | [Айсара](manuscript/02-aysara.md) | Айсара | готово |
-| III | [Вилена](manuscript/03-vilena.md) | Вилена | дописана, ждёт отзыва автора ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
+| III | [Вилена](manuscript/03-vilena.md) | Вилена | дописана, вторая редакция, ждёт отзыва автора ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
 
 ## Лор
 
@@ -31,6 +31,9 @@
 - [География Малых Степей](lore/geografiya-malyh-stepey.md) (с картой народов)
 - [Религии и боги](lore/religii.md)
 - [Пелена и её боги](lore/pelena.md)
+- [Магия и потоки](lore/magiya.md)
+- [Кадемир](lore/kademir.md) (карта, княжеские роды, гербы)
+- [Трираниум](lore/triranium.md)
 - [Инквизиция: звания и должности](lore/inkviziciya.md)
 - [Культуры Малых Степей](lore/stepnye-kultury.md)
 - [Ксафезский язык](lore/ksafezskiy-yazyk.md)
