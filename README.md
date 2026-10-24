@@ -23,6 +23,7 @@
 | I | [Балер](manuscript/01-baler.md) | Балер | готово, отредактировано ([первая версия](drafts/01-baler-pervaya-versiya.md)) |
 | II | [Айсара](manuscript/02-aysara.md) | Айсара | готово |
 | III | [Вилена](manuscript/03-vilena.md) | Вилена | дописана, вторая редакция, ждёт отзыва автора ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
+| ??? | [Интерлюдия](manuscript/03b-interlyudiya.md) | безымянный одержимый | черновик: резня в Абертроне |
 
 ## Лор
 
