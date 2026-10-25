@@ -36,6 +36,7 @@
 - [Хронология мира и календарь](lore/hronologiya.md)
 - [География Малых Степей](lore/geografiya-malyh-stepey.md) (с картой народов)
 - [Религии и боги](lore/religii.md)
+- [Расы мира](lore/rasy.md)
 - [Пелена и её боги](lore/pelena.md)
 - [Магия и потоки](lore/magiya.md)
 - [Кадемир](lore/kademir.md) (карта, княжеские роды, гербы)
