@@ -25,7 +25,8 @@
 | III | [Неустановленной природы](manuscript/03-vilena.md) | Вилена | готово, отредактировано ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
 | ??? | [???](manuscript/03b-interlyudiya.md) | безымянный одержимый | готово: резня в Абертроне |
 | IV | [Сон-трава](manuscript/04-aysara.md) | Айсара | готово, отредактировано ([заметки](notes/glava-04.md)) |
-| V | [Старик у дороги](manuscript/05-baler.md) | Балер | черновик, ждёт отзыва автора ([заметки](notes/glava-05.md)) |
+| V | [Старик у дороги](manuscript/05-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-05.md)) |
+| VI | [Камень Сабгаса](manuscript/06-vilena.md) | Вилена | черновик, ждёт отзыва автора ([заметки](notes/glava-06.md), [план боя](notes/boy-u-kamnya-sabgasa.md)) |
 
 ## Лор
 
