@@ -30,7 +30,8 @@
 ## Лор
 
 - [Персонажи](lore/personazhi.md)
-- [Хронология и календарь](lore/hronologiya.md)
+- [Хронология событий книги](lore/hronologiya-knigi.md) (по дням)
+- [Хронология мира и календарь](lore/hronologiya.md)
 - [География Малых Степей](lore/geografiya-malyh-stepey.md) (с картой народов)
 - [Религии и боги](lore/religii.md)
 - [Пелена и её боги](lore/pelena.md)
