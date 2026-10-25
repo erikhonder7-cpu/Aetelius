@@ -26,7 +26,7 @@
 | ??? | [???](manuscript/03b-interlyudiya.md) | безымянный одержимый | готово: резня в Абертроне |
 | IV | [Сон-трава](manuscript/04-aysara.md) | Айсара | готово, отредактировано ([заметки](notes/glava-04.md)) |
 | V | [Место для гостя](manuscript/05-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-05.md)) |
-| VI | [Камень Сабгаса](manuscript/06-vilena.md) | Вилена | черновик, ждёт отзыва автора ([заметки](notes/glava-06.md), [план боя](notes/boy-u-kamnya-sabgasa.md)) |
+| VI | [Триумф](manuscript/06-vilena.md) | Вилена | черновик, ждёт отзыва автора ([заметки](notes/glava-06.md), [план боя](notes/boy-u-kamnya-sabgasa.md)) |
 
 ## Лор
 
