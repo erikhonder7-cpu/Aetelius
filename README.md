@@ -41,6 +41,7 @@
 - [Магия и потоки](lore/magiya.md)
 - [Кадемир](lore/kademir.md) (карта, княжеские роды, гербы)
 - [Трираниум](lore/triranium.md)
+- [Деньги](lore/dengi.md)
 - [Инквизиция: звания и должности](lore/inkviziciya.md)
 - [Культуры Малых Степей](lore/stepnye-kultury.md)
 - [Ксафезский язык](lore/ksafezskiy-yazyk.md)
