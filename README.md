@@ -27,6 +27,7 @@
 | IV | [Сон-трава](manuscript/04-aysara.md) | Айсара | готово, отредактировано ([заметки](notes/glava-04.md)) |
 | V | [Место для гостя](manuscript/05-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-05.md)) |
 | VI | [Триумф](manuscript/06-vilena.md) | Вилена | готово, опубликовано ([заметки](notes/glava-06.md), [план боя](notes/boy-u-kamnya-sabgasa.md)) |
+| VII | [Камень Сабгаса](manuscript/07-aysara.md) | Айсара | черновик, ждёт отзыва автора ([заметки](notes/glava-07.md)) |
 
 ## Лор
 
