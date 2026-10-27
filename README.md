@@ -28,7 +28,7 @@
 | V | [Место для гостя](manuscript/05-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-05.md)) |
 | VI | [Триумф](manuscript/06-vilena.md) | Вилена | готово, опубликовано ([заметки](notes/glava-06.md), [план боя](notes/boy-u-kamnya-sabgasa.md)) |
 | VII | [Чёрное небо](manuscript/07-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-07.md)) |
-| ??? | [???](manuscript/07b-interlyudiya.md) | безымянный аколит | черновик: проповедь в Великом храме Трираниума ([заметки](notes/interlyudiya-07b.md)) |
+| ??? | [???](manuscript/07b-interlyudiya.md) | безымянный аколит | готово, вычитано: проповедь в Великом храме Трираниума ([заметки](notes/interlyudiya-07b.md)) |
 | VIII | [Гость](manuscript/08-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-08.md)) |
 
 ## Лор
