@@ -21,7 +21,7 @@
 |---|---|---|---|
 | 0 | [Пролог](manuscript/00-prolog.md) | хроника | готово, переписан ([первая версия](drafts/00-vvedenie-pervaya-versiya.md)) |
 | I | [Медная монета](manuscript/01-baler.md) | Балер | переписана заново ([заметки](notes/glava-01.md); прежние версии: [первая](drafts/01-baler-pervaya-versiya.md), [вторая](drafts/01-baler-vtoraya-versiya.md)) |
-| II | [Канот и кость](manuscript/02-aysara.md) | Айсара | готово, отредактировано |
+| II | [Канот и кость](manuscript/02-aysara.md) | Айсара | переписана заново ([заметки](notes/glava-02.md); [прежняя версия](drafts/02-aysara-predydushchaya-versiya.md)) |
 | III | [Неустановленной природы](manuscript/03-vilena.md) | Вилена | готово, отредактировано ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
 | ??? | [???](manuscript/03b-interlyudiya.md) | безымянный одержимый | готово: резня в Абертроне |
 | IV | [Сон-трава](manuscript/04-aysara.md) | Айсара | готово, отредактировано ([заметки](notes/glava-04.md)) |
