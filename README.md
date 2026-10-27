@@ -43,6 +43,8 @@
 - [Кадемир](lore/kademir.md) (карта, княжеские роды, гербы)
 - [Трираниум](lore/triranium.md)
 - [Деньги](lore/dengi.md)
+- [Власть в Империи](lore/vlast.md) (вместо старой «Вертикали власти»)
+- [Армия Империи: звания и должности](lore/armiya.md)
 - [Инквизиция: звания и должности](lore/inkviziciya.md)
 - [Культуры Малых Степей](lore/stepnye-kultury.md)
 - [Ксафезский язык](lore/ksafezskiy-yazyk.md)
