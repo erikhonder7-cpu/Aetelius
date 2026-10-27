@@ -20,7 +20,7 @@
 | № | Глава | Рассказчик | Статус |
 |---|---|---|---|
 | 0 | [Пролог](manuscript/00-prolog.md) | хроника | готово, переписан ([первая версия](drafts/00-vvedenie-pervaya-versiya.md)) |
-| I | [Медная монета](manuscript/01-baler.md) | Балер | готово, отредактировано ([первая версия](drafts/01-baler-pervaya-versiya.md)) |
+| I | [Медная монета](manuscript/01-baler.md) | Балер | переписана заново ([заметки](notes/glava-01.md); прежние версии: [первая](drafts/01-baler-pervaya-versiya.md), [вторая](drafts/01-baler-vtoraya-versiya.md)) |
 | II | [Канот и кость](manuscript/02-aysara.md) | Айсара | готово, отредактировано |
 | III | [Неустановленной природы](manuscript/03-vilena.md) | Вилена | готово, отредактировано ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
 | ??? | [???](manuscript/03b-interlyudiya.md) | безымянный одержимый | готово: резня в Абертроне |
