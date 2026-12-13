@@ -20,7 +20,7 @@
 
 | № | Глава | Рассказчик | Статус |
 |---|---|---|---|
-| 0 | [Пролог](manuscript/00-prolog.md) | хроника | готово, переписан ([первая версия](drafts/00-vvedenie-pervaya-versiya.md)) |
+| 0 | [Пролог](manuscript/00-prolog.md) | Юлий II | готово, переписан в живую сцену ([первая версия](drafts/00-vvedenie-pervaya-versiya.md)) |
 | I | [Медная монета](manuscript/01-baler.md) | Балер | переписана заново ([заметки](notes/glava-01.md); прежние версии: [первая](drafts/01-baler-pervaya-versiya.md), [вторая](drafts/01-baler-vtoraya-versiya.md)) |
 | II | [Канот и кость](manuscript/02-aysara.md) | Айсара | переписана заново, вычитана ([заметки](notes/glava-02.md); [прежняя версия](drafts/02-aysara-predydushchaya-versiya.md)) |
 | III | [Неустановленной природы](manuscript/03-vilena.md) | Вилена | готово, отредактировано ([заметки](notes/glava-03.md)); [старая версия](drafts/03-vilena-staraya-versiya.md) не канон, кроме истории с домом культистов |
@@ -31,6 +31,7 @@
 | VII | [Чёрное небо](manuscript/07-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-07.md)) |
 | ??? | [???](manuscript/07b-interlyudiya.md) | безымянный аколит | готово, вычитано: проповедь в Великом храме Трираниума ([заметки](notes/interlyudiya-07b.md)) |
 | VIII | [Гость](manuscript/08-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-08.md)) |
+| IX | [Цена слова](manuscript/09-vilena.md) | Вилена | готово, вычитано ([заметки](notes/glava-09.md)) |
 
 ## Лор
 
