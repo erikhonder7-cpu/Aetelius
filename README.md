@@ -31,7 +31,7 @@
 | VII | [Чёрное небо](manuscript/07-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-07.md)) |
 | ??? | [???](manuscript/07b-interlyudiya.md) | безымянный аколит | готово, вычитано: проповедь в Великом храме Трираниума ([заметки](notes/interlyudiya-07b.md)) |
 | VIII | [Гость](manuscript/08-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-08.md)) |
-| IX | [Цена слова](manuscript/09-vilena.md) | Вилена | готово, вычитано ([заметки](notes/glava-09.md)) |
+| IX | [Честное слово](manuscript/09-vilena.md) | Вилена | готово, вычитано ([заметки](notes/glava-09.md)) |
 
 ## Лор
 
