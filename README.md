@@ -32,7 +32,7 @@
 | ??? | [???](manuscript/07b-interlyudiya.md) | безымянный аколит | готово, вычитано: проповедь в Великом храме Трираниума ([заметки](notes/interlyudiya-07b.md)) |
 | VIII | [Гость](manuscript/08-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-08.md)) |
 | IX | [Честное слово](manuscript/09-vilena.md) | Вилена | готово, вычитано ([заметки](notes/glava-09.md)) |
-| X | [Чужая кровь](manuscript/10-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-10.md)) |
+| X | [Пустые руки](manuscript/10-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-10.md)) |
 
 ## Лор
 
