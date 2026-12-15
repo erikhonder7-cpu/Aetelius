@@ -33,7 +33,7 @@
 | VIII | [Гость](manuscript/08-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-08.md)) |
 | IX | [Честное слово](manuscript/09-vilena.md) | Вилена | готово, вычитано ([заметки](notes/glava-09.md)) |
 | X | [Пустые руки](manuscript/10-aysara.md) | Айсара | готово, вычитано ([заметки](notes/glava-10.md)) |
-| XI | [Голод](manuscript/11-baler.md) | Балер | черновик (рабочее название) |
+| XI | [Порядок вещей](manuscript/11-baler.md) | Балер | готово, вычитано ([заметки](notes/glava-11.md)) |
 
 ## Лор
 
