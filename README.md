@@ -42,7 +42,7 @@
 
 | № | Рассказ | Время и рассказчик | Статус |
 |---|---|---|---|
-| 1 | [Тот, кто отвечает быстрее](manuscript/stories/tot-kto-otvechaet-bystree.md) | 101 г. DOI, Вилена | черновик готов: первая облава в Тараканьих Садах ([обложка](assets/cover-tot-kto-otvechaet-bystree.jpg)) |
+| 1 | [Тот, кто отвечает быстрее](manuscript/stories/tot-kto-otvechaet-bystree.md) | 101 г. DOI, Вилена | готово, вычитано: первая облава в Тараканьих Садах ([обложка](assets/cover-tot-kto-otvechaet-bystree.jpg)) |
 
 ## Лор
 
